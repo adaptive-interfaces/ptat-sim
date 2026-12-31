@@ -1,8 +1,13 @@
 # ============================================================
 # CITATION.cff (How to cite this project)
 # ============================================================
+# REQ: Professional open projects SHOULD include this file.
+# USAGE: See https://citation-file-format.github.io/ for details.
+# check with:
+# uvx cffconvert --validate
 
 cff-version: "1.2.0"
+message: "If you use this work, please cite it using the metadata in CITATION.cff."
 type: software
 
 title: "ptat-sim: Synthetic PTAT Sensor Simulation Engine"
@@ -43,5 +48,3 @@ keywords:
   - pyright
   - hatchling
   - zensical
-
-message: "If you use this work, please cite it using the metadata in this file."

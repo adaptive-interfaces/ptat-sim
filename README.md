@@ -1,5 +1,7 @@
 # ptat-sim
 
+Archived December 2026. No longer maintained.
+
 [![Adaptive Interfaces](https://img.shields.io/badge/adaptive--interfaces-schema-blue?logo=github)](https://github.com/adaptive-interfaces)
 [![Docs Site](https://img.shields.io/badge/docs-site-blue?logo=github)](https://adaptive-interfaces.github.io/ptat-sim/)
 [![Repo](https://img.shields.io/badge/repo-GitHub-black?logo=github)](https://github.com/adaptive-interfaces/ptat-sim)
@@ -100,7 +102,7 @@ the `SensorReading` interface defined here.
 
 uv self update
 uv python pin 3.15
-uv sync --extra dev --extra docs --upgrade
+uv sync --upgrade
 
 uvx pre-commit install
 
@@ -135,4 +137,4 @@ Read [`AGENTS.md`](AGENTS.md) for workflow requirements.
 
 ## License
 
-MIT © 2026 [Adaptive Interfaces](https://github.com/adaptive-interfaces)
+MIT 2026 [Adaptive Interfaces](https://github.com/adaptive-interfaces)

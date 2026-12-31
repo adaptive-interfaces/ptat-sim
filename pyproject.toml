@@ -20,7 +20,7 @@ dependencies = [
     "adaptive-manifest-schema"
 ]
 
-[project.optional-dependencies]
+[dependency-groups]
 # WHY: Optional dependency groups keep the core install clean and focused.
 dev = [
     "build",
