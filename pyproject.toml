@@ -108,6 +108,17 @@ force-sort-within-sections = true
 [tool.ruff.lint.pydocstyle]
 convention = "google"
 
+# === TOOL: UV (PYTHON ENVIRONMENT AND DEPENDENCY MANAGEMENT) ===
+
+[tool.uv]
+# WHY: Install all dependency groups defined by this repository by default.
+# This keeps the canonical setup command identical across project types while
+# allowing each repository to declare only the tooling it actually needs.
+default-groups = "all"
+
+# WHY: Allow time for newly published dependency releases to be evaluated.
+exclude-newer = "7 days"
+
 # ============================================================
 # SECTION 3: BUILD SYSTEM
 # ============================================================

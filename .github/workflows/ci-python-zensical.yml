@@ -60,7 +60,7 @@ jobs:
         run: uv python install ${{ env.PYTHON_VERSION }}
 
       - name: A4) Install all dependencies
-        run: uv sync --extra dev --extra docs --upgrade
+        run: uv sync --frozen
 
       - name: A5) Show tool versions
         run: |
